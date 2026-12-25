@@ -1,0 +1,17 @@
+TASCHENHANDY (Fabric, Minecraft 1.21.11) - ungetesteter erster Stand
+
+JAR bauen ueber GitHub (nichts installieren):
+1. Neues Repository anlegen und den gesamten Inhalt dieses Ordners hochladen.
+   Wichtig: auch den versteckten Ordner .github (.github/workflows/build.yml).
+2. Reiter "Actions" > "JAR bauen" > ggf. "Run workflow".
+3. Beim fertigen Lauf unter "Artifacts" "taschenhandy-jar" herunterladen.
+
+Am PC: JDK 21 und Gradle 9.2 installieren, im Ordner "gradle build". JAR liegt in build/libs.
+
+Installieren: JAR zusammen mit Fabric API in den mods-Ordner (Fabric Loader noetig).
+Anrufe: Simple Voice Chat bei euch und auf dem Server. Erst im Voice-Chat eine Gruppe
+erstellen, dann im Handy beim Kontakt auf "Anruf". "X" verlaesst die Gruppe.
+
+Nachrichten laufen ueber /msg und sind fuer den Server sichtbar.
+Wer die Mod nicht hat, sieht sie als normale Fluesternachricht.
+Der Verlauf wird beim Verlassen des Servers geloescht.
